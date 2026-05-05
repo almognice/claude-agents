@@ -1,0 +1,1 @@
+print("Market agent started")
